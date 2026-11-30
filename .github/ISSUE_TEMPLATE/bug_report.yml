@@ -1,0 +1,29 @@
+name: Bug report / Hata bildirimi
+description: Something does not work as expected / Beklediğin gibi çalışmayan bir şey
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened? / Ne oldu?
+      description: What did you do, what did you expect, what happened instead? / Ne yaptın, ne bekledin, ne oldu?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Navi version / Navi sürümü
+      description: Settings → About / Ayarlar → Hakkında
+      placeholder: "0.9.39"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows sürümü
+      placeholder: "Windows 11 24H2"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else? / Eklemek istediğin?
+      description: Screenshots are welcome. Please remove personal information. / Ekran görüntüsü ekleyebilirsin; kişisel bilgileri sil.
