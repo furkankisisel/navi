@@ -2,6 +2,15 @@
 
 Installers are published in [navi-releases](https://github.com/furkankisisel/navi-releases/releases). / Kurulum dosyaları navi-releases deposunda yayınlanır.
 
+## 1.0.0 — 2026-12-03
+- Free drag-to-position & lock: drag the pill anywhere on the desktop or taskbar from Settings › Appearance (**Position**), align with smart edge/center snapping, and lock it above all apps and the taskbar; taskbar lyric/AI strip dynamically fits content with a configurable max width.
+- Optional suppression of native Windows volume/brightness OSD and toast notification banners (without touching Windows Do Not Disturb), plus optional Navi notification sound in Settings › Appearance.
+- Left-clicking the system tray Navi icon now opens Settings directly.
+- Fixes: Spotify Like, lyrics matching, album art refresh, extra taskbar icon, and Rust helper stability.
+- Serbest konumlandırma ve kilitleme: Ayarlar › Görünüm'deki **Konumlandır** ile hapı ekranda veya görev çubuğunda istediğin yere sürükle, akıllı mıknatısla hizala ve **Kilitle** ile tüm uygulamaların ve görev çubuğunun üstünde tut; görev çubuğu şarkı sözü/AI şeridi içeriğe göre genişler ve azami genişlik ayarlanabilir.
+- Windows ses/parlaklık göstergesini ve bildirim balonlarını gizleme (isteğe bağlı, Rahatsız Etmeyin'e dokunmadan) ve Navi bildirim sesi (Ayarlar › Görünüm).
+- Sistem tepsisindeki Navi simgesine tıklamak doğrudan Ayarlar'ı açar.
+- Düzeltmeler: Spotify Beğen, şarkı sözü eşleştirme, albüm kapağı yenileme, görev çubuğunda fazladan simge ve Rust yardımcısı kararlılığı.
 ## 0.9.39 — 2026-11-30
 - Housekeeping after the calendar removal. / Takvim kaldırıldıktan sonra iç temizlik.
 
